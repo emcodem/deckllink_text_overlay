@@ -44,6 +44,7 @@ def setup_logging():
     # Suppress noisy loggers
     logging.getLogger('av').setLevel(logging.WARNING)
     logging.getLogger('PyQt6').setLevel(logging.WARNING)
+    logging.getLogger('comtypes').setLevel(logging.INFO)  # DEBUG: 80 lines per second about released frames, 0.9 GB per day
 
     logger = logging.getLogger(__name__)
     logger.info("Logging initialized")
